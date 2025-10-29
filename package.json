@@ -1,0 +1,20 @@
+{
+  "name": "parcel-starting-code",
+  "version": "1.0.0",
+  "description": "parcel-starting-code",
+  "type": "module",
+  "homepage": "https://loitweb.github.io/name-repo",
+  "scripts": {
+    "dev": "parcel src/index.html --open",                                                         
+    "build": "parcel build src/index.html --public-url ./",                                        
+    "predeploy": "npm run build",                                                                  
+    "deploy": "gh-pages -d dist"                                                                   
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.0",
+    "gh-pages": "^6.3.0"
+  }
+}
